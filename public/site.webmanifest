@@ -1,0 +1,13 @@
+{
+  "name": "FRAMEFLOW — Video Editing · Content · Studio",
+  "short_name": "FRAMEFLOW",
+  "description": "Dynamischer Videoschnitt für Podcasts, Creator und Social Media.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04070F",
+  "theme_color": "#04070F",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180", "purpose": "any maskable" }
+  ]
+}

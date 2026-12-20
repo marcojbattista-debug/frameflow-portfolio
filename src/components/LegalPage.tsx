@@ -12,16 +12,16 @@ const content: Record<
     eyebrow: "Rechtliches",
     title: "Impressum",
     notice:
-      "Dieses Impressum ist ein technischer Platzhalter und enthält keine erfundenen Personen- oder Unternehmensangaben. Bitte ergänze vor der Veröffentlichung die vollständigen, für deinen Auftritt zutreffenden Pflichtangaben – idealerweise über einen Impressum-Generator deines Hosting-Anbieters oder anwaltliche Beratung.",
+      "Pflichtangaben gemäß § 5 DDG.",
     sections: [
       {
-        heading: "Angaben gemäß § 5 TMG",
+        heading: "Angaben gemäß § 5 DDG",
         body: (
           <>
-            <p>[Vor- und Nachname bzw. Name des Unternehmens / Einzelunternehmens]</p>
+            <p>Hannes Leonardo Caspar Battista</p>
             <p>Markenauftritt: FRAMEFLOW</p>
-            <p>[Straße und Hausnummer]</p>
-            <p>[Postleitzahl und Ort, Land]</p>
+            <p>Lanzelhohl 31</p>
+            <p>55128 Mainz, Deutschland</p>
           </>
         ),
       },
@@ -47,28 +47,12 @@ const content: Record<
         heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
         body: (
           <>
-            <p>[Name der verantwortlichen Person]</p>
-            <p>[Anschrift wie oben]</p>
+            <p>Hannes Leonardo Caspar Battista</p>
+            <p>Lanzelhohl 31, 55128 Mainz</p>
           </>
         ),
       },
-      {
-        heading: "EU-Streitschlichtung",
-        body: (
-          <p>
-            Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{" "}
-            <a
-              className="text-cyan-300 underline decoration-cyan-500/50 underline-offset-2 hover:text-cyan-200"
-              href="https://ec.europa.eu/consumers/odr/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://ec.europa.eu/consumers/odr/
-            </a>
-            . [Ob und unter welcher E-Mail-Adresse du an Streitbeilegungsverfahren teilnimmst, bitte ergänzen.]
-          </p>
-        ),
-      },
+    
       {
         heading: "Haftung für Inhalte und Links",
         body: (
@@ -95,16 +79,26 @@ const content: Record<
     eyebrow: "Rechtliches",
     title: "Datenschutzerklärung",
     notice:
-      "Diese Datenschutzerklärung ist ein technischer Platzhalter und beschreibt die hier umgesetzte, datensparsame Technik. Personenbezogene Pflichtangaben (verantwortliche Stelle, Hosting-Details, Fristen, Aufsichtsbehörde) müssen vor dem Live-Gang ergänzt werden.",
-    sections: [
+      "Kurze Übersicht zum Umgang mit Daten auf dieser Website.",
+        sections: [
       {
+        heading: "Datenschutz",
+        body: (
+          <>
+            <p>Diese Website wird bei GitHub Pages gehostet. Beim Aufruf der Seite verarbeitet der Hostingdienst technisch notwendige Daten wie die IP-Adresse und den Zeitpunkt des Zugriffs in Server-Logdateien.</p>
+            <p>Diese Website setzt keine Cookies und kein Tracking-Werkzeug ein.</p>
+            <p>Wenn du uns per E-Mail an kontakt@frameflowmedia.eu schreibst, verarbeiten wir die Angaben aus deiner Nachricht nur zur Beantwortung deiner Anfrage.</p>
+          </>
+        ),
+      },
+    {
         heading: "1. Verantwortlicher",
         body: (
           <>
-            <p>[Vor- und Nachname bzw. Unternehmensname]</p>
-            <p>[Straße, Hausnummer, PLZ, Ort, Land]</p>
+            <p>Hannes Leonardo Caspar Battista</p>
+            <p>Lanzelhohl 31, 55128 Mainz</p>
             <p>
-              E-Mail:{" "}
+              E-Mail:{"kontakt@frameflowmedia.eu"}
               <a className="text-cyan-300 underline decoration-cyan-500/50 underline-offset-2 hover:text-cyan-200" href={`mailto:${brand.email}`}>
                 {brand.email}
               </a>
@@ -112,98 +106,8 @@ const content: Record<
           </>
         ),
       },
-      {
-        heading: "2. Hosting und Bereitstellung der Website",
-        body: (
-          <>
-            <p>
-              Diese Website ist eine statische Website und wird über [Hosting-Anbieter / Bereitstellungsweg, z. B.
-              IONOS-Webspace per SFTP-Upload oder einen Static-Hosting-Dienst] unter{" "}
-              <span className="text-mist-200">{brand.domain}</span> bereitgestellt.
-            </p>
-            <p>
-              Beim Aufruf verarbeitet der Hosting-Provider in der Regel Server-Logdaten (z. B. gekürzte IP-Adresse,
-              Datum und Uhrzeit, aufgerufene URL, Referrer, Browsertyp und Betriebssystem). [Konkrete
-              Verarbeitungszwecke, Rechtsgrundlage (Art. 6 Abs. 1 lit. f DSGVO), Speicherdauer und ein
-              Auftragsverarbeitungsvertrag (AVV) bitte ergänzen.]
-            </p>
-          </>
-        ),
-      },
-      {
-        heading: "3. Kontaktaufnahme per E-Mail",
-        body: (
-          <p>
-            Wenn du uns per E-Mail an{" "}
-            <a className="text-cyan-300 underline decoration-cyan-500/50 underline-offset-2 hover:text-cyan-200" href={`mailto:${brand.email}`}>
-              {brand.email}
-            </a>{" "}
-            kontaktierst, werden die von dir übermittelten Daten (Name, E-Mail-Adresse, Inhalt) zur Bearbeitung deiner
-            Anfrage verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DSGVO. [Speicherdauer und weitere
-            Empfänger bitte ergänzen.]
-          </p>
-        ),
-      },
-      {
-        heading: "4. Kontaktformular funktioniert per E-Mail (mailto)",
-        body: (
-          <p>
-            Das Kontaktformular dieser Website übermittelt keine Daten an einen Server der Website und speichert keine
-            Eingaben in einer Datenbank. Beim Absenden wird ausschließlich dein eigenes E-Mail-Programm mit einer
-            vorbefüllten Nachricht geöffnet (<span className="text-mist-200">mailto:</span>). Erst wenn du diese
-            E-Mail selbst versendest, werden deine Angaben an {brand.email} übertragen.
-          </p>
-        ),
-      },
-      {
-        heading: "5. Externe Inhalte: TikTok und YouTube",
-        body: (
-          <>
-            <p>
-              Der Portfolio-Bereich verlinkt auf drei Clips bei TikTok (vm.tiktok.com / tiktok.com) sowie auf den
-              YouTube-Kanal „Paul Freerider“ (youtube.com) für Longform- und Shortform-Content.
-            </p>
-            <p>
-              Diese Website bindet keine TikTok- oder YouTube-Videos bzw. -Player ein und setzt keine
-              Drittanbieter-Cookies oder Tracking-Pixel dieser Plattformen. Die Vorschaubilder der TikTok-Clips wurden
-              lokal in die Website übernommen. Erst beim Anklicken der Links verlässt du {brand.domain}; ab diesem
-              Zeitpunkt gelten die Datenschutzbestimmungen von TikTok bzw. YouTube/Google.
-            </p>
-          </>
-        ),
-      },
-      {
-        heading: "6. Lokale Schriftarten, Cookies und Analyse",
-        body: (
-          <>
-            <p>
-              Die Schriftarten werden lokal über die Website ausgeliefert (Self-Hosting) – es erfolgt keine Verbindung
-              zu Google Fonts oder anderen externen Font-Diensten.
-            </p>
-            <p>
-              Diese Website setzt keine Cookies für Analyse- oder Werbezwecke und verwendet keinen
-              Reichweiten-Messdienst. [Falls zukünftig Analyse-, Marketing- oder Embedding-Dienste eingebunden werden,
-              muss diese Erklärung angepasst und gegebenenfalls eine Einwilligungslösung ergänzt werden.]
-            </p>
-          </>
-        ),
-      },
-      {
-        heading: "7. Deine Rechte",
-        body: (
-          <p>
-            Du hast nach der DSGVO insbesondere Rechte auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art.
-            17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21) sowie
-            Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77). [Die für dich zuständige
-            Aufsichtsbehörde bitte ergänzen.]
-          </p>
-        ),
-      },
-      {
-        heading: "8. Aktualität",
-        body: <p>[Stand der Datenschutzerklärung: Datum eintragen, z. B. nach dem finalen Hosting-Setup.]</p>,
-      },
-    ],
+     
+   ],   
   },
 };
 

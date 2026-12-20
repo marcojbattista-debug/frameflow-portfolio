@@ -35,44 +35,12 @@ const content: Record<
                 {brand.email}
               </a>
             </p>
-            <p>[Telefonnummer – optional, aber für schnelle Erreichbarkeit empfohlen]</p>
+            
           </>
         ),
       },
-      {
-        heading: "Umsatzsteuer-ID",
-        body: <p>[Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG, falls vorhanden bzw. umsatzsteuerpflichtig]</p>,
-      },
-      {
-        heading: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
-        body: (
-          <>
-            <p>Hannes Leonardo Caspar Battista</p>
-            <p>Lanzelhohl 31, 55128 Mainz</p>
-          </>
-        ),
-      },
-    
-      {
-        heading: "Haftung für Inhalte und Links",
-        body: (
-          <p>
-            [Platzhalter für die Haftungshinweise nach den allgemeinen Vorschriften (insbesondere §§ 7–10 TMG) sowie
-            für die Haftung für externe Links. Diese Texte sollten über einen aktuellen Impressum-Generator oder
-            rechtliche Beratung ergänzt werden.]
-          </p>
-        ),
-      },
-      {
-        heading: "Urheberrecht",
-        body: (
-          <p>
-            [Platzhalter: Hinweis zum Urheberrecht an den von FRAMEFLOW erstellten Videos, Schnitten, Grafiken und
-            Texten sowie zu den Rechten an gezeigten Drittinhalten.]
-          </p>
-        ),
-      },
-    ],
+     ],
+     
   },
 
   datenschutz: {
